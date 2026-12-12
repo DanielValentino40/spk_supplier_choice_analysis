@@ -1,0 +1,21 @@
+{
+  "keterangan": "Matriks perbandingan berpasangan antar kriteria skala Saaty 1-9. Urutan mengikuti data/kriteria.json.",
+  "skala": {
+    "1": "sama penting",
+    "3": "sedikit lebih penting",
+    "5": "cukup lebih penting",
+    "7": "jauh lebih penting",
+    "9": "mutlak lebih penting",
+    "2,4,6,8": "nilai antara"
+  },
+  "urutan": ["C1", "C2", "C3", "C4", "C5", "C6"],
+  "matriks": [
+    [1.0,    1.0,    2.0, 2.0, 3.0,      3.0],
+    [1.0,    1.0,    2.0, 2.0, 3.0,      4.0],
+    [0.5,    0.5,    1.0, 2.0, 2.0,      2.0],
+    [0.5,    0.5,    0.5, 1.0, 2.0,      2.0],
+    [0.3333, 0.3333, 0.5, 0.5, 1.0,      1.0],
+    [0.3333, 0.25,   0.5, 0.5, 1.0,      1.0]
+  ],
+  "catatan_hasil": "lambda_max = 6.0725 | CI = 0.0145 | RI = 1.24 | CR = 0.0117 (VALID, CR < 0.1)"
+}

@@ -1,0 +1,16 @@
+id,nama_supplier,kota,segmen,harga,kualitas,ketepatan_pengiriman,kapasitas_pasokan,jarak,fleksibilitas_pembayaran
+S-01,PT Sumber Makmur,Surabaya,Ekonomis,9200,66,80,14,32,2
+S-02,CV Berkah Jaya,Gresik,Ekonomis,8800,68,79,16,28,1
+S-03,UD Sinar Abadi,Sidoarjo,Ekonomis,9500,70,82,18,24,2
+S-04,Toko Grosir Pak Slamet,Mojokerto,Ekonomis,8600,64,78,12,38,2
+S-05,PT Prima Kualitas,Surabaya,Premium,15500,94,97,40,12,5
+S-06,CV Global Bahan,Jakarta,Premium,16500,92,96,45,45,4
+S-07,PT Nusantara Supply,Semarang,Premium,14800,90,95,38,30,5
+S-08,UD Makmur Lokal,Sidoarjo,Lokal,11200,76,88,10,3,5
+S-09,Toko Bahanku,Surabaya,Lokal,10800,74,90,8,5,5
+S-10,CV Tetangga Jaya,Gresik,Lokal,11800,78,86,12,8,4
+S-11,UD Sido Makmur,Sidoarjo,Lokal,11000,75,91,9,4,5
+S-12,PT Sentra Bahan Besar,Gresik,Volume Besar,13200,86,84,44,26,3
+S-13,CV Pabrik Sejahtera,Pasuruan,Volume Besar,13900,88,83,42,40,3
+S-14,PT Andalan Pasokan,Surabaya,Volume Besar,12800,84,86,36,18,4
+S-15,CV Mitra Produksi,Mojokerto,Volume Besar,14200,87,81,43,35,3

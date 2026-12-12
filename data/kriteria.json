@@ -1,0 +1,50 @@
+[
+  {
+    "kode": "C1",
+    "nama": "Harga",
+    "kolom": "harga",
+    "satuan": "Rp/kg",
+    "arah": "cost",
+    "deskripsi": "Harga beli bahan baku per kilogram. Semakin rendah semakin baik (cost)."
+  },
+  {
+    "kode": "C2",
+    "nama": "Kualitas Bahan",
+    "kolom": "kualitas",
+    "satuan": "skor 1-100",
+    "arah": "benefit",
+    "deskripsi": "Skor mutu bahan hasil uji kadar air, kebersihan, dan keseragaman. Semakin tinggi semakin baik (benefit)."
+  },
+  {
+    "kode": "C3",
+    "nama": "Ketepatan Pengiriman",
+    "kolom": "ketepatan_pengiriman",
+    "satuan": "%",
+    "arah": "benefit",
+    "deskripsi": "Persentase pengiriman yang tiba sesuai jadwal dalam 12 bulan terakhir. Semakin tinggi semakin baik (benefit)."
+  },
+  {
+    "kode": "C4",
+    "nama": "Kapasitas Pasokan",
+    "kolom": "kapasitas_pasokan",
+    "satuan": "ton/bulan",
+    "arah": "benefit",
+    "deskripsi": "Kemampuan maksimum memasok bahan baku per bulan. Semakin besar semakin baik (benefit)."
+  },
+  {
+    "kode": "C5",
+    "nama": "Jarak",
+    "kolom": "jarak",
+    "satuan": "km",
+    "arah": "cost",
+    "deskripsi": "Jarak tempuh dari gudang supplier ke gudang UMKM. Semakin dekat semakin baik (cost)."
+  },
+  {
+    "kode": "C6",
+    "nama": "Fleksibilitas Pembayaran",
+    "kolom": "fleksibilitas_pembayaran",
+    "satuan": "skor 1-5",
+    "arah": "benefit",
+    "deskripsi": "Kelonggaran termin pembayaran (1 = wajib tunai, 5 = tempo lebih dari 30 hari). Semakin longgar semakin baik (benefit)."
+  }
+]
