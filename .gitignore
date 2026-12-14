@@ -21,3 +21,5 @@ Thumbs.db
 
 # Hasil ekspor lokal
 *.log
+
+.env
