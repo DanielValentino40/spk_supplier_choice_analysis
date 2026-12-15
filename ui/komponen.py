@@ -44,17 +44,17 @@ def mulai_halaman(judul: str, subjudul: str = "", ikon: str = "📦") -> None:
 
 
 # ------------------------------------------------------------------- pemuatan
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, ttl=60)
 def data_kriteria() -> list[dict]:
     return muat_kriteria()
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, ttl=60)
 def data_alternatif() -> pd.DataFrame:
     return muat_alternatif()
 
 
-@st.cache_data(show_spinner=False)
+@st.cache_data(show_spinner=False, ttl=60)
 def data_ahp() -> dict:
     return muat_ahp()
 

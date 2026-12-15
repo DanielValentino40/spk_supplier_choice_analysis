@@ -1,0 +1,2 @@
+# Normalisasi akhir baris (LF/CRLF) supaya tidak ada peringatan line-ending saat commit
+* text=auto
