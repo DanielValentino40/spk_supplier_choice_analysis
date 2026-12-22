@@ -99,7 +99,7 @@ Uji setiap poin, beri tanda ✓ atau ✗ beserta catatan.
 3. Tombol unduh CSV menghasilkan berkas yang bisa dibuka.
 
 **Bagian B — AHP**
-4. CR yang tampil di Pembobotan AHP = 0,0117.
+4. CR yang tampil di Pembobotan AHP = 0,0116.
 5. Total bobot = 100,00%.
 6. Mengubah satu nilai matriks mengubah CR.
 7. Tombol "Kembalikan ke matriks awal" mengembalikan nilai semula.

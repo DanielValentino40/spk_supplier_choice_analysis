@@ -169,14 +169,14 @@ Dengan matriks AHP default:
 
 | Kriteria | Bobot |
 |---|---|
-| Kualitas Bahan | 27,99% |
-| Harga | 26,68% |
-| Ketepatan Pengiriman | 16,48% |
-| Kapasitas Pasokan | 13,08% |
-| Jarak | 8,08% |
-| Fleksibilitas Pembayaran | 7,70% |
+| Kualitas Bahan | 41,34% |
+| Harga | 25,54% |
+| Ketepatan Pengiriman | 5,41% |
+| Kapasitas Pasokan | 15,37% |
+| Jarak | 8,99% |
+| Fleksibilitas Pembayaran | 3,34% |
 
-λmax = 6,0725 · CI = 0,0145 · RI = 1,24 · **CR = 0,0117 (valid)**
+λmax = 6,0580 · CI = 0,0116 · RI = 1,24 · **CR = 0,0094 (valid)**
 
 Peringkat 1 tiap metode:
 

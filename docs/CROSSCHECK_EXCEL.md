@@ -59,17 +59,17 @@ Rumus kunci:
 
 | Ukuran | Hasil Aplikasi | Hasil Excel | Status |
 |---|---|---|---|
-| Bobot Harga | 26,68% | | |
-| Bobot Kualitas | 27,99% | | |
-| Bobot Ketepatan | 16,48% | | |
-| Bobot Kapasitas | 13,08% | | |
-| Bobot Jarak | 8,08% | | |
-| Bobot Fleksibilitas | 7,70% | | |
+| Bobot Harga | 25,54% | | |
+| Bobot Kualitas | 41,34% | | |
+| Bobot Ketepatan | 5,41% | | |
+| Bobot Kapasitas | 15,37% | | |
+| Bobot Jarak | 8,99% | | |
+| Bobot Fleksibilitas | 3,34% | | |
 | Total bobot | 100,00% | | |
-| λmax | 6,0725 | | |
-| CI | 0,0145 | | |
+| λmax | 6,0580 | | |
+| CI | 0,0116 | | |
 | RI (n = 6) | 1,24 | | |
-| CR | 0,0117 | | |
+| CR | 0,0116 | | |
 
 ---
 
@@ -86,25 +86,25 @@ Bobot memakai **bobot AHP** (hasil Sheet 1). Normalisasi:
 | Peringkat | Supplier (Hasil Aplikasi) | Supplier (Hasil Excel) | Status |
 |---|---|---|---|
 | 1 | PT Prima Kualitas | | |
-| 2 | PT Nusantara Supply | | |
-| 3 | CV Global Bahan | | |
-| 4 | UD Makmur Lokal | | |
-| 5 | PT Sentra Bahan Besar | | |
-| 6 | PT Andalan Pasokan | | |
-| 7 | UD Sido Makmur | | |
-| 8 | CV Pabrik Sejahtera | | |
-| 9 | CV Mitra Produksi | | |
+| 2 | CV Global Bahan | | |
+| 3 | PT Sentra Bahan Besar | | |
+| 4 | PT Nusantara Supply | | |
+| 5 | CV Pabrik Sejahtera | | |
+| 6 | CV Mitra Produksi | | |
+| 7 | PT Andalan Pasokan | | |
+| 8 | UD Makmur Lokal | | |
+| 9 | UD Sido Makmur | | |
 | 10 | Toko Bahanku | | |
 | 11 | CV Tetangga Jaya | | |
 | 12 | UD Sinar Abadi | | |
 | 13 | CV Berkah Jaya | | |
-| 14 | Toko Grosir Pak Slamet | | |
-| 15 | PT Sumber Makmur | | |
+| 14 | PT Sumber Makmur | | |
+| 15 | Toko Grosir Pak Slamet | | |
 
 | Skor acuan | Hasil Aplikasi | Hasil Excel | Selisih |
 |---|---|---|---|
-| SAW peringkat 1 | 0,8061 | | |
-| SAW peringkat 2 | 0,7799 | | |
+| SAW peringkat 1 | 0,8018 | | |
+| SAW peringkat 2 | 0,7778 | | |
 
 ---
 
@@ -126,25 +126,25 @@ Bobot memakai **bobot AHP**. Langkah:
 | Peringkat | Supplier (Hasil Aplikasi) | Supplier (Hasil Excel) | Status |
 |---|---|---|---|
 | 1 | PT Prima Kualitas | | |
-| 2 | UD Makmur Lokal | | |
-| 3 | PT Andalan Pasokan | | |
+| 2 | PT Andalan Pasokan | | |
+| 3 | PT Sentra Bahan Besar | | |
 | 4 | PT Nusantara Supply | | |
-| 5 | UD Sido Makmur | | |
-| 6 | PT Sentra Bahan Besar | | |
-| 7 | Toko Bahanku | | |
+| 5 | UD Makmur Lokal | | |
+| 6 | CV Mitra Produksi | | |
+| 7 | CV Pabrik Sejahtera | | |
 | 8 | CV Global Bahan | | |
-| 9 | CV Tetangga Jaya | | |
-| 10 | CV Mitra Produksi | | |
-| 11 | CV Pabrik Sejahtera | | |
+| 9 | UD Sido Makmur | | |
+| 10 | CV Tetangga Jaya | | |
+| 11 | Toko Bahanku | | |
 | 12 | UD Sinar Abadi | | |
-| 13 | PT Sumber Makmur | | |
-| 14 | CV Berkah Jaya | | |
+| 13 | CV Berkah Jaya | | |
+| 14 | PT Sumber Makmur | | |
 | 15 | Toko Grosir Pak Slamet | | |
 
 | Skor acuan | Hasil Aplikasi | Hasil Excel | Selisih |
 |---|---|---|---|
-| V peringkat 1 | 0,0767 | | |
-| V peringkat 2 | 0,0724 | | |
+| V peringkat 1 | 0,0776 | | |
+| V peringkat 2 | 0,0728 | | |
 
 ---
 
@@ -223,8 +223,8 @@ Paling praktis: duplikat Sheet 4, lalu ganti baris bobot dengan hasil Sheet 1
 
 | Skor acuan | Hasil Aplikasi | Hasil Excel | Selisih |
 |---|---|---|---|
-| C peringkat 1 | 0,6202 | | |
-| C peringkat 2 | 0,6040 | | |
+| C peringkat 1 | 0,6457 | | |
+| C peringkat 2 | 0,6375 | | |
 
 ---
 

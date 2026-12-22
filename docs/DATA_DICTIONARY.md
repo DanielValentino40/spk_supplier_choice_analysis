@@ -56,7 +56,7 @@ Matriks perbandingan berpasangan 6×6 skala Saaty.
 | `skala` | Arti nilai skala Saaty |
 | `catatan_hasil` | Hasil uji konsistensi matriks default |
 
-Hasil uji matriks default: λmax = 6,0725 · CI = 0,0145 · RI = 1,24 · **CR = 0,0117 (valid)**
+Hasil uji matriks default: λmax = 6,0580 · CI = 0,0116 · RI = 1,24 · **CR = 0,0094 (valid)**
 
 ---
 
