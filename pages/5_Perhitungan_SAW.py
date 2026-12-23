@@ -11,7 +11,6 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-from engine.rekap import bobot_netral
 from engine.saw import hitung_saw
 from ui.chart import bar_ranking
 from ui.komponen import (
@@ -34,14 +33,7 @@ kriteria = data_kriteria()
 df = data_alternatif()
 nama_kolom = {k["kolom"]: k["nama"] for k in kriteria}
 
-sumber = st.radio(
-    "Sumber bobot",
-    ["Bobot AHP", "Bobot netral (sama rata)"],
-    horizontal=True,
-    key="sumber_bobot_saw",
-    help="Bobot netral dipakai untuk melihat hasil murni metode tanpa pengaruh preferensi.",
-)
-bobot = ambil_bobot() if sumber == "Bobot AHP" else bobot_netral(len(kriteria))
+bobot = ambil_bobot()
 
 hasil, detail = hitung_saw(df, kriteria, bobot)
 R = detail["normalisasi"]

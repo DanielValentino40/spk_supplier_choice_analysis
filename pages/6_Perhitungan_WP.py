@@ -11,7 +11,6 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-from engine.rekap import bobot_netral
 from engine.wp import hitung_wp
 from ui.chart import bar_ranking
 from ui.komponen import (
@@ -34,13 +33,7 @@ kriteria = data_kriteria()
 df = data_alternatif()
 nama_kolom = {k["kolom"]: k["nama"] for k in kriteria}
 
-sumber = st.radio(
-    "Sumber bobot",
-    ["Bobot AHP", "Bobot netral (sama rata)"],
-    horizontal=True,
-    key="sumber_bobot_wp",
-)
-bobot = ambil_bobot() if sumber == "Bobot AHP" else bobot_netral(len(kriteria))
+bobot = ambil_bobot()
 
 hasil, detail = hitung_wp(df, kriteria, bobot)
 
